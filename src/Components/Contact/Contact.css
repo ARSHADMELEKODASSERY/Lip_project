@@ -1,0 +1,119 @@
+.footer {
+  position: relative;
+  width: 100%;
+  margin-top: 300px;
+}
+.upper{
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+.upper-up{
+    margin-top: -151px;
+    width: 80%;
+    height: 280px;
+    border-radius: 35px;
+    border:2px solid #ff5000;
+    background-color: #fff;
+    /* position: absolute; */
+     display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem;
+   position: absolute;
+  bottom: -150px; /* half the height of the white box */
+  z-index: 2;
+}
+.upper-left {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  top: 50%;
+}
+.upper-left h1{
+    font-size: 40px;
+    color: #ff5000;
+}
+.upper-left p{
+    font-size: 20px;
+    color: #ff5000;
+}
+.upper-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+  padding: 20px;
+}
+
+.input-row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.upper-right input {
+    padding: 10px;
+    border: 2px solid #ff5000;
+    border-radius: 20px;
+}
+
+.upper-right button {
+  color: white;
+  cursor: pointer;
+  width: 100%;
+    border: 2px solid #ff5000;
+    background: #ff5000;
+    border-radius: 20px;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 10px;
+    margin-top: 18px;
+}
+/* .bottom{
+    width: 100%;
+    height: 500px;
+    background-color: #ff5000;
+    display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  padding: 2rem;
+  color: white;
+}
+.col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+} */
+.bottom {
+  width: 100%;
+  min-height: 500px;
+  background-color: #ff5000;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  padding: 10rem 2rem 3rem; /* top padding increased to make space for overlap */
+  color: white;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 1;
+  border-top: 2px solid #ff5000;
+}
+
+.col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 30px;
+}
+.col h2{
+
+}
+
+.icons {
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  font-size: 1.8rem;
+}

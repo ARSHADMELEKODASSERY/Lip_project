@@ -1,0 +1,62 @@
+.about {
+  padding: 40px;
+  min-height: 60vh;
+}
+
+/* Horizontal scroll container */
+.card-scroll-section {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding: 20px;
+  scroll-behavior: smooth;
+}
+
+.card-scroll-section::-webkit-scrollbar {
+  height: 8px;
+}
+
+.card-scroll-section::-webkit-scrollbar-thumb {
+  border-radius: 4px;
+}
+
+/* Card styles */
+.card {
+  flex: 1;
+  border-radius: 18px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  height: 500px;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(255, 165, 0, 0.4);
+}
+
+/* Overlay with title text */
+.card-overlay {
+  position: absolute;
+  top: 0;
+  left: 10%;
+  width: 100%;
+  color: #fff;
+  padding: 20px 0;
+  border-radius: 0 0 12px 12px;
+}
+
+.card-overlay .shop {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+.card-overlay .titles {
+  margin: 0;
+  font-size: 38px;
+  font-weight: 600;
+}
